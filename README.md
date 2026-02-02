@@ -5,7 +5,7 @@
 
 - 💬 Ask me about **Web development**
 
-- 📫 How to reach me **tharukadilsara@gmil.com**
+- 📫 How to reach me **tharukadilsara9@gmail.com**
 
 
 
